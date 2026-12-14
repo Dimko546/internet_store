@@ -106,9 +106,7 @@ def create_charts(data):
     charts_dir = BASE_DIR / "charts"
     charts_dir.mkdir(parents=True, exist_ok=True)
 
-    # ---------------------------------
-    # ГРАФИК 1. Продажи по месяцам
-    # ---------------------------------
+    #1
 
     months = sales_by_month(data)
 
@@ -136,9 +134,7 @@ def create_charts(data):
 
     plt.close(fig)
 
-    # ---------------------------------
-    # ГРАФИК 2. Продажи по категориям
-    # ---------------------------------
+    #2
 
     categories = sales_by_category(data)
 
@@ -165,9 +161,7 @@ def create_charts(data):
 
     plt.close(fig)
 
-    # ---------------------------------
-    # ГРАФИК 3. Распределение продаж
-    # ---------------------------------
+    #3
 
     values = [row["sales"] for row in data]
 
@@ -189,9 +183,7 @@ def create_charts(data):
 
     plt.close(fig)
 
-    # ---------------------------------
-    # ГРАФИК 4. Цена и количество
-    # ---------------------------------
+    #4
 
     quantities = [row["quantity"] for row in data]
     prices = [row["unit_price"] for row in data]
@@ -213,8 +205,6 @@ def create_charts(data):
     )
 
     plt.close(fig)
-
-    print("\nВсе четыре графика успешно сохранены!")
 
 
 
