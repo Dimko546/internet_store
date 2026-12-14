@@ -34,7 +34,6 @@ def main():
 
     data = load_data()
 
-    print("Файл успешно прочитан!")
     print("Количество строк:", len(data))
     print("Количество столбцов:", len(data[0]))
     print("Первая строка:")
