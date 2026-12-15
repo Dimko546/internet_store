@@ -78,7 +78,7 @@ def calculate_revenue(data):
 def numpy_analysis(data):
     values = np.array([row["sales"] for row in data])
 
-    print("\n--- АНАЛИЗ NUMPY ---")
+    print("\n АНАЛИЗ NUMPY ")
 
     print("Форма массива:", values.shape)
 
