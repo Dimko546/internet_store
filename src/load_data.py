@@ -24,14 +24,11 @@ def load_data():
             row["order_date"] = datetime.strptime(
                 row["order_date"], "%Y-%m-%d"
             ).date()
-
             data.append(row)
-
     return data
 
 
 def main():
-
     data = load_data()
 
     print("Количество строк:", len(data))
